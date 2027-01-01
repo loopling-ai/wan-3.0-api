@@ -169,6 +169,20 @@ def render_money(models: list[dict], dollars: str, day: str) -> str:
 # The makers' own API prices a second, in US dollars, all read again on their pages on January 1, 2027. The catalog holds ours alone.
 # A model it adds has no row here until somebody reads its maker's page: `official` and `below` refuse it until then.
 OFFICIAL = {
+    "happywan": {"480p": 0.0500, "720p": 0.1000, "1080p": 0.2000},
+    "kling-4.0": {"720p": 0.1570, "1080p": 0.2350},
+    "kling-4.5": {"480p": 0.0660, "1080p": 0.2460},
+    "magi-2": {"1080p": 0.0800},
+    "muse-video-2": {"720p": 0.0800},
+    "omni-1.2-flash": {"720p": 0.0695, "1080p": 0.1043, "4k": 0.2085},
+    "pixverse-v7": {"480p": 0.0356, "720p": 0.0711, "1080p": 0.1422, "2k": 0.2667},
+    "seedance-2.0": {"480p": 0.0703, "720p": 0.1512, "1080p": 0.3742, "4k": 0.7776},
+    "seedance-2.0-fast": {"480p": 0.0562, "720p": 0.1210},
+    "seedance-2.0-mini": {"480p": 0.0352, "720p": 0.0756},
+    "seedance-2.5": {"480p": 0.1028, "720p": 0.2311, "1080p": 0.5686, "4k": 0.9137},
+    "seedance-2.5-flash": {"480p": 0.0673, "720p": 0.1512},
+    "seedance-2.6": {"720p": 0.2527, "1080p": 0.6221, "4k": 1.0109},
+    "seedance-2.6-flash": {"480p": 0.0500, "720p": 0.1015, "1080p": 0.2041},
     "wan-3.0": {"720p": 0.1000, "1080p": 0.2000},
 }
 
